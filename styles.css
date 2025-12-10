@@ -6,7 +6,7 @@
 
 body {
     min-height: 100vh;
-    background: #000000;
+    background: #00000000;
     overflow: hidden;
     font-family: 'Segoe UI', sans-serif;
 }
@@ -186,4 +186,5 @@ body {
     top: 40%;              /* mantiene la misma altura */
     right: 100%;           /* cruza toda la pantalla hacia la izquierda */
     transform: translateY(0) rotate(-15deg);
+
 }
