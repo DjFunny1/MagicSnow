@@ -6,7 +6,7 @@
 
 body {
     min-height: 100vh;
-    background: #0000003e;
+    background: #000000;
     overflow: hidden;
     font-family: 'Segoe UI', sans-serif;
 }
@@ -47,7 +47,7 @@ body {
     border-radius: 60px;
     font-size: 12px;
     font-weight: bold;
-    color: gray;
+    color: rgb(193, 224, 242);
     cursor: pointer;
     box-shadow: 0 10px 40px rgba(0,0,0,0.4);
     transition: all 0.4s ease;
@@ -99,7 +99,7 @@ body {
     bottom: 0;
     left: -10%;
     width: 120%;
-    height: 60px;
+    height: 85px;
     background: radial-gradient(ellipse at center, rgba(255,255,255,0.15) 0%, transparent 70%),
                 radial-gradient(ellipse at 20% 80%, rgba(255,255,255,0.12) 0%, transparent 65%),
                 radial-gradient(ellipse at 80% 60%, rgba(255,255,255,0.18) 0%, transparent 70%);
@@ -120,7 +120,7 @@ body {
     bottom: 40px;
     left: 0;
     width: 100%;
-    height: 15px;
+    height: 40px;
     background: 
         radial-gradient(ellipse 200px 40px at 10% 50%, rgba(255,255,255,0.4) 0%, transparent 60%),
         radial-gradient(ellipse 250px 50px at 45% 30%, rgba(255,255,255,0.3) 0%, transparent 60%),
@@ -129,6 +129,7 @@ body {
         radial-gradient(ellipse 300px 55px at 70% 20%, rgba(255,255,255,0.3) 0%, transparent 60%);
     opacity: 0.7;
 }
+
 #windButton {
     position: fixed;
     text-align: center;
